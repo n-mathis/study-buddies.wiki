@@ -1,4 +1,3 @@
-# Welcome to the study-buddies wiki!
 In case you get this error while running `npx react-native run-ios`:
 
 `error Failed to build iOS project. We ran “xcodebuild” command but it exited with error code 65`
